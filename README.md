@@ -1,4 +1,4 @@
-# Olá! ¡Hola! 👋 Soy Maria Josiele Barbosa Furtado
+# Olá! ¡Hola! 👋 Soy Maria Josiele 
 
 ### 💬 Atención al cliente en portugués · 🗄️ Banco de datos y sistemas · 📊 Gestión de negocios
 
@@ -8,7 +8,7 @@
 
 ## ✨ Sobre mí / Sobre mim
 
-Soy una profesional orientada a las personas y a la organización, con experiencia en **atención al cliente en portugués** y formación en **banco de datos, análisis de datos, gestión de negocios y sistemas**. Me gusta convertir información en orden, dar respuestas claras y cuidar cada detalle para que el trabajo fluya.
+Soy una profesional orientada a las personas y a la organización, con experiencia en **atención al cliente en portugués** y  **banco de datos, análisis de datos, gestión de negocios y sistemas**. Me gusta convertir información en orden, dar respuestas claras y cuidar cada detalle para que el trabajo fluya.
 
 *Sou uma profissional orientada a pessoas e organização, com experiência em atendimento ao cliente em português e formação em banco de dados, análise de dados, gestão de negócios e sistemas.*
 
